@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>CV Maker</title>
+<link rel="stylesheet" href="CV Maker.CSS">
+<link rel="website icon" href="OIP1.jpg">
+
+</head>
+
+<body>
+<!-- Full Body  --> <!-- 📨 -->
+<div class="div_owner">
+<!-- Input Container (left side) -->
+<div class="container">
+    <div class="toolbar">
+        <button id="refresh_btn">Refresh 🔄️</button>
+        <button id="undo-btn" title="Undo"> <span>⤺</span> </button>
+        <button id="redo-btn" title="Redo"> <span>⤻</span> </button>
+        <button class="button">☰</button>
+            <div id="overlay" class="overlay"></div>
+<aside id="sideMenu" class="side-menu">
+  <button class="close-btn" id="closeMenu">×</button>  
+    <div class="main_div">
+       <p id="S_P">📘 html BASIC TAGS</p>
+          <hr>
+<b><p style="text-align: center;">Code = text or Hint</p></b>
+<img width="450px" src="1.jpeg" alt=""> <br>
+<img width="450px"src="2.jpeg" alt=""> <br>
+
+    </div>
+    </div>
+
+    <hr style="width: 100%; max-width: 85%;">
+        <h1 id="h1">Create Your CV </h1>
+        <Button class="button" id="btnForm1">First Form</Button>        
+        <Button class="button" id="btnForm2">Second Form</Button>
+    <br>
+
+<!-- First form input -->
+      <div id="form1">
+        <h2 class="icel" >Information:</h2>
+        <div class="name"> Full Name <input id="entername" class="input "type="text" placeholder="Enter Your Full Name" > </div>
+        <div class="pf"> Profession <input id="enterpfn" class="input "type="text" placeholder="Enter Your Profession" > </div>
+        <div class="is"> Image Select <input class="input" id="CF" type="file" value="Choose File"> </div>
+        <button id="AI" onclick="addimage()">Add Image</button>
+        
+        <h2 class="icel" >Contact:</h2>
+        <div class="number"> Mobile Number <input id="mob_num" class="input" type="text" placeholder="+92 123 4567890" > </div>
+        <div class="ei"> Email ID <input id="email_id" class="input" type="email" placeholder="yourgmail123@gmail.com"> </div>
+        <div class="web"> WebSite <input id="web_link" class="input" type="link" placeholder="https://www.website.com"> </div>
+        <div class="li"> Linkdin <input id="li_pf" class="input" type="text" placeholder="www.linkedin.com" > </div>
+        <div class="loc"> Location <input id="loc" class="input" type="text" placeholder="Lahore, Pakistan" > </div>
+    <div id="firstedu">
+        <h2 class="icel" >Education:</h2>
+        <div class="year"> Years <input id="deg_y1" class="input" type="text" placeholder="2021-2025" > </div>
+        <div class="degree"> Degree <input id="degree" class="input" type="text" placeholder="Bachelor Degree in Computer Science" > </div>
+        <div class="uni"> University <input id="uni" class="input" type="text" placeholder="Univeristy Name" > </div>
+        <button id="add">Add</button>
+    </div>    
+
+        <h2 class="icel" >Languages(%):</h2>
+        <div class="english"> English <input id="eng_lang" class="input" type="text" placeholder="80%" > </div>
+        <div class="urdu"> Urdu <input id="urdu_lang" class="input" type="text" placeholder="90%" > </div>
+        <div class="spanich"> Spanish <input id="spanish_lang" class="input" type="text" placeholder="40%" > </div>
+        <div class="spanich"> Others <input id="other_lang" class="input" type="text" placeholder="50%" > </div>
+      </div>
+        
+        <button id="prt_btn">🖨️ PRINT CV </button>
+<!-- Sencond Form Input -->
+    <div id="form2" style="display:none;">
+        <h2 class="icel">Profile</h2>
+        <textarea name="" id="para_details" class="textarea" rows="4" cols="40" placeholder="Enter Your Profile Summary (Paragrapg 1)"></textarea>
+        <!-- <textarea name="" id="para_details3" class="textarea" rows="4" cols="40" placeholder="Enter Your Profile Summary (Paragraph 2)"></textarea> -->
+    
+        <h2 class="icel">Experince</h2>
+        <textarea name="" id="exp" class="textarea" rows="4" cols="40" placeholder="Enter Your Experince"></textarea>
+    
+        <h2 class="icel">Professional Skills</h2>
+        <textarea name="" id="skillss" class="textarea" rows="2" cols="40" placeholder="html, CSS, JavaScript, Bootstrap & etc"></textarea>
+        <textarea name="" id="skills2" class="textarea" rows="1" cols="18" placeholder="CSS"></textarea>
+        <textarea name="" id="skills3" class="textarea" rows="1" cols="18" placeholder="JavaScript"></textarea>
+        <textarea name="" id="skills4" class="textarea" rows="1" cols="18" placeholder="BootStrap"></textarea>
+        <textarea name="" id="skills5" class="textarea" rows="1" cols="18" placeholder="etc"></textarea>
+    
+        <h2 class="icel">Projects</h2>
+        <textarea name="" id="projectss" class="textarea" rows="2" cols="40" placeholder="Clocks, ChatBox, CV Maker, etc"></textarea>
+        <textarea name="" id="projectss2" class="textarea" rows="1" cols="18" placeholder="ChatBox"></textarea>
+        <textarea name="" id="projectss3" class="textarea" rows="1" cols="18" placeholder="CV Maker"></textarea>
+        <textarea name="" id="projectss4" class="textarea" rows="1" cols="18" placeholder="Invoice Maker"></textarea>
+        <textarea name="" id="projectss5" class="textarea" rows="1" cols="18" placeholder="Instagram"></textarea>
+        <textarea name="" id="projectss6" class="textarea" rows="1" cols="18" placeholder="Tic Tak Toe"></textarea>
+        <textarea name="" id="projectss7" class="textarea" rows="1" cols="18" placeholder="Others"></textarea>
+    
+        <h2 class="icel">Interests</h2>
+        <textarea name="" id="Interestss" class="textarea" rows="4" cols="40" placeholder="Gaming, Coding, Reading & Others" style="margin-bottom: 10px;"> </textarea>
+    </div>
+
+</div>
+
+
+<!-- Output Container -->
+    <div class="maincontainer">        
+        <div class="mc2">
+            <div class="side" style="width: 100%; max-width: 260px; height: 1111px;">
+        <div class="h1_pic" id="outputImage"></div>
+        <h2 id="urname" class="h2h3">ENTER YOUR NAME</h2>
+        <h3 id="pfan" class="h2h3">WEB DEVELOPER</h3>
+        <hr style="width: 70%;">
+        <P class="ciel">CONTACT INFO</P>
+<!-- 🖂 -->
+        <ul>
+            <li id="contact" class="c_info">📞 &nbsp; +92 123 4567890</li>
+            <li id="mail" class="c_info">✉️&nbsp;&nbsp;&nbsp; yourgmail123@gmail.com</li>
+            <li id="website" class="c_info">🌐 &nbsp;&nbsp; https://website.com</li>
+            <li id="li_link" class="c_info">[in] &nbsp;&nbsp;&nbsp;www.linkedin.com</li>
+            <li id="loc2" class="c_info"> 📍 &nbsp;&nbsp;&nbsp; Lahore, Pakistan</li>
+        </ul>
+        <br>
+        <hr style="width: 70%;">
+        <br>
+        <P class="ciel">EDUCATION</P>
+        <ul>
+           <li id="deg_y" class="edu_info">2021-2025</li>
+           <li id="degree2" class="edu_info">Bachelor Degree in Computer Science</li>
+           <li id="uni2" class="edu_info">Univeristy Name</li>
+           <li id="" class="edu_info"></li>
+           <li id="" class="edu_info"></li>
+        </ul>
+        <hr style="width: 70%;">
+        <P class="ciel">LANGUAGES</P>
+
+        <ul>
+           <li id="eng_lang2">English</li>
+           <li id="urdu_lang2">Urdu</li>
+           <li id="spanish_lang2"></li>
+           <li id="other_lang2"></li>
+           <li id=""></li>
+        </ul>
+        <!-- <br><br><br> -->
+    </div>
+<!-- ........................................................ -->
+        <div>
+        <h1 class="PESPI"> PROFILE</h1>
+        <hr class="PESPIhr">
+        <p id="para_details2" class="para">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Illum non iste laudantium obcaecati impedit earum corrupti neque tempore? Atque debitis sunt corrupti ipsam voluptatibus distinctio provident minus labore dignissimos vero.
+            <br><br> Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ducimus natus, doloribus, tenetur dolorum corrupti harum deleniti magnam veritatis culpa vel corporis. Voluptates earum perspiciatis aperiam aliquid quia vel quod dicta.
+        </p>
+        <!-- <p id="para_details4" class="para">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Illum non iste laudantium obcaecati impedit earum corrupti neque tempore? Atque debitis sunt corrupti ipsam voluptatibus distinctio provident minus labore dignissimos vero.</p> -->
+        <h1 class="PESPI"> EXPERIANCE</h1>
+        <hr class="PESPIhr">
+        <p id="exp2" class="para">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Illum non iste laudantium obcaecati impedit earum corrupti neque tempore? Atque debitis sunt corrupti ipsam voluptatibus distinctio provident minus labore dignissimos vero.</p>
+        
+        <h1 class="PESPI"> PROFESSIONAL SKILLS</h1>
+        <hr class="PESPIhr">
+        <ul>
+            <li id="skill1" class="skills">html</li>
+            <li id="skill2" class="skills">CSS</li>
+            <li id="skill3" class="skills">JavaScript</li>
+            <li id="skill4" class="skills">Bootstrap</li>
+            <li id="skill5" class="skills">Others</li>
+        </ul>
+        
+        <h1 class="PESPI"> PROJECTS </h1>
+        <hr class="PESPIhr">
+        <ul>
+            <li id="project1" class="projects">Clocks</li>
+            <li id="project2" class="projects">ChatBot</li>
+            <li id="project3" class="projects">CV Maker</li>
+            <li id="project4" class="projects">Invoice Maker</li>
+            <li id="project5" class="projects">Instagram</li>
+            <li id="project6" class="projects">Tic Tak Toe</li>
+            <li id="project7" class="projects">Others</li>
+        </ul>
+        
+        <h1 class="PESPI"> INTEREST</h1>
+        <hr class="PESPIhr">
+
+        <div class="int">
+        <p id="Interests1" class="ints">🎮 Gaming</p>
+        <p id="" class="ints">💻 Coding</p>
+        <p id="" class="ints">📖 Reading</p>
+        <p id="" class="ints">➕ Others</p>
+        
+        </div>
+        </div>
+    </div>
+</div>
+</div>
+
+<script src="CV Maker.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- .replace(/\n/g, "<br>") -->

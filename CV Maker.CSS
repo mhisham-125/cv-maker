@@ -1,0 +1,454 @@
+body
+
+{
+    /* background-image: url(./invoice2.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center; */
+
+    background-color: rgb(137, 137, 248);
+
+/* Hamburger button */
+.button {
+  /* font-size: 26px; */
+  padding: 10px 15px;
+  cursor: pointer;
+  background: black;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+/* Overlay (background dim) */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.4);
+  display: none;
+  z-index: 998;
+}
+
+/* Side menu */
+.side-menu {
+  position: fixed;
+  top: 0;
+  left: -510px;   /* hidden by default */
+  width: 470px;
+  height: 100%;
+  background: #111;
+  color: white;
+  padding: 20px;
+  transition: 0.3s ease;
+  z-index: 999;
+  overflow: scroll;
+}
+
+/* When menu is active */
+.side-menu.active {
+  left: 0;
+}
+
+/* Show overlay */
+.overlay.active {
+  display: block;
+}
+
+/* Close button */
+.close-btn {
+  font-size: 30px;
+  background: none;
+  color: white;
+  border: none;
+  cursor: pointer;
+  float: right;
+}
+.close-btn:hover
+{
+    background-color: gray;
+    /* color: gray; */
+}
+/* Menu text */
+#S_P 
+{
+    /* width: 100%;
+    max-width: 300px; */
+    text-align: center;
+    margin-top: 20px;
+    font-size: 18px;
+    color: red;
+}
+
+/* Optional links/buttons */
+.side-menu a button {
+  margin-top: 10px;
+  padding: 8px;
+  width: 100%;
+  cursor: pointer;
+}
+
+/*  Hamburger button css end */
+
+
+/* CV Input */
+    #h1 
+    {
+        text-align: center;
+    }
+    .icel 
+    {
+        margin-left: 10px;
+    }
+    textarea 
+    {
+        margin-left: 5px;
+    }
+    .input
+    {
+        width: 90%;
+        margin-top: 5px;
+        border-radius: 5px; 
+        border-color: transparent; 
+    }
+    .div_owner 
+    {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        align-items: flex-start;
+    }
+ 
+    .container 
+    {
+        /* float: left; */
+        margin-top: 10px;
+        width: 100%;
+        max-width: 350px;
+        border: 2px solid rgb(19, 19, 132);
+        border-radius: 20px;
+    }
+    .name, .pf, .is, .number, .ei, .web, .li, .loc, .year, .degree,
+    .uni, .english, .urdu, .spanich 
+    {
+        display: flex;
+        flex-direction: column;
+        padding: 4px 10px 4px 25px;
+        margin: 5px;
+        border: 2px solid rgb(19, 19, 132);
+        border-radius: 50px;
+    }
+
+    .button 
+    {
+        background-color: rgb(19, 19, 132);
+        color: white;
+        padding: 5px 15px 5px 15px;
+        border-radius: 5px;
+        margin: 10px 25px 20px 35px;
+        transition: 0.6s ease;
+    }
+    .button:hover
+    {
+        background-color: rgb(56, 56, 206);
+        border-color: transparent;
+        box-shadow: 2px 2px 5px 5px rgb(22, 22, 91);
+    }
+
+    #refresh_btn 
+    {
+        background-color: rgb(19, 19, 132);
+        color: white;
+        padding: 5px 15px 6px 15px;
+        border-radius: 20px;
+        margin: 10px 0px 0px 20px;
+        transition: 1s ease;
+    }
+    #refresh_btn:hover
+    {
+        background-color: rgb(56, 56, 206);
+        border-color: transparent;
+        box-shadow: 2px 2px 5px 5px rgb(22, 22, 91);
+    }
+
+    #undo-btn
+    {
+        background-color: rgb(19, 19, 132);
+        color: white;
+        padding: 2px 10px 2px 10px;
+        border-radius: 10px;
+        margin: 10px 0px 0px 20px;   
+        font-size: 14pt;
+        transition: 0.6s ease;
+    }
+    #undo-btn:hover
+    {
+        background-color: rgb(56, 56, 206);
+        border-color: transparent;
+    }
+
+    #redo-btn
+    {
+        background-color: rgb(19, 19, 132);
+        color: white;
+        padding: 2px 10px 2px 10px;
+        border-radius: 10px;
+        font-size: 14pt;
+        transition: 0.6s ease;
+        /* margin: 10px 0px 0px 20px;         */
+    }
+    #redo-btn:hover
+    {
+        background-color: rgb(56, 56, 206);
+        border-color: transparent;
+    }
+
+
+
+    .ur_btn
+    {
+        background-color: transparent;
+        color: white;
+        /* padding: 5px; */
+        /* border-radius: 20px; */
+        margin-left: 10px;
+        transform: rotate(180deg);
+        font-size: 14pt;
+        border: 2px solid transparent;
+    }
+    .ur_btn:hover
+    {
+        border-color: transparent;
+        
+    }
+   
+    #CF 
+    {
+        margin-left: 50px; 
+        width: 195px; 
+        /* border-radius: 5px; */
+        background-color: transparent;
+        transition: 0.6s ease;
+    }
+    #AI    {
+        background-color: rgb(19, 19, 132);
+        color: white;
+        padding: 5px 15px 5px 15px;
+        border-radius: 5px;
+        margin: 10px 20px 50px 220px;
+        transition: 0.6s ease;
+    }
+    #AI:hover
+        {
+        background-color: rgb(56, 56, 206);
+        border-color: transparent;
+        box-shadow: 2px 2px 5px 5px rgb(22, 22, 91);
+    }
+    #add
+    {
+        background-color: rgb(19, 19, 132);
+        color: white;
+        padding: 5px 15px 5px 15px;
+        border-radius: 5px;
+        margin: 10px 20px 10px 280px;
+        transition: 0.6s ease;
+    }
+    #add:hover
+    {
+        background-color: rgb(56, 56, 206);
+        border-color: transparent;
+        box-shadow: 2px 2px 5px 5px rgb(22, 22, 91);
+    }
+    #prt_btn 
+    {
+        width: 90%; 
+        margin: 10px 10px 10px 20px; 
+        border: 2px solid transparent; 
+        border-radius: 50px; 
+        background-color: rgb(19, 19, 132); 
+        color: white;
+        padding: 10px;
+        cursor: pointer;
+        transition: 0.6s ease;
+    }
+    #prt_btn:hover
+    {
+        background-color: rgb(56, 56, 206);
+        box-shadow: 2px 2px 5px 5px rgb(22, 22, 91);
+    } 
+    
+/* CV Output */
+
+    .maincontainer
+    {
+        box-shadow: 8px 8px 16px rgba(0,0,0,0.5);   /* dark shadow for depth */
+        /* box-shadow:    -8px -8px 16px rgba(255,255,255,0.5); */  /* light highlight for light source */;
+        margin-top: 10px;
+        display: inline-block;
+        width: 100%;
+        max-width: 850px;
+        height: 1111px auto;
+        /* height: auto; */
+        overflow: hidden;
+        background-color: white;
+        /* border: 2px solid black; */
+    }
+    .side
+    {
+        background-color: rgb(73, 73, 143);
+        color: white;
+        border: 2px solid transparent;
+        border-radius: 0px 25px 25px 0px;
+        /* width: 270px; */
+        /* height: 1111px; */
+    }
+    .h1_pic
+    {
+        width: 200px;
+        height: 200px;
+        border: 1px solid black;
+        border-radius: 50%;
+        margin: 30px auto;
+        background-color: azure;
+        overflow: hidden;
+    }
+    .h1_pic img 
+    {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+    .h2h3
+    {
+        text-align: center;
+        font-weight: normal;
+    }
+    .ciel 
+    {
+        margin-left: 10px;
+        font-size: 18pt;
+        font-weight: bold;
+    }
+    .c_info
+    {
+        margin-left: -15px;
+    }
+    li
+    {
+        list-style: none;
+    }
+    .edu_info
+    {
+        margin-left: -10px;
+    }
+    #deg_y 
+    {
+        font-weight: bold;
+        color: rgb(13, 13, 57);
+
+    }
+    .mc2
+    {
+        display: flex;
+        gap: 1px;
+        align-items: flex-start;
+    } 
+    .PESPIhr
+    {
+        width: 95%; 
+        padding: 0px; 
+        margin-top: -20px; 
+        margin-bottom: -7px; 
+        height: 2px; 
+        background-color: rgb(56, 133, 164) 
+    }
+
+/* PROFILE DETAILS */
+
+    .PESPI
+    {
+        margin-left: 15px;
+        color: rgb(56, 133, 164);
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS',;
+    }
+    .para
+    {
+        text-align: justify;
+        margin-left: 30px;
+        padding-right: 20px;
+        line-height: 1.4;
+    }
+    .skills, .projects 
+    {
+        list-style: disc;
+        margin-left: 15px;
+    }
+    .int
+    {
+        padding-top: 15px;
+    }
+    .ints
+    {
+        display: inline;
+        margin: 10px 10px 10px 50px ;
+    }
+ /* Media & querry */
+   @media (max-width: 999px) {
+    .div_owner {
+        flex-direction: column;
+    }
+    .container {
+        width: 100%;
+        margin: auto;
+    }
+    .maincontainer {
+        width: 100%;
+    }
+
+    .side {
+        width: 100% !important;
+    }
+    .h1_pic {
+        margin: 20px auto;
+    }
+        .c_info
+    {
+        margin-left: -29px;
+    }
+    .edu_info
+    {
+        margin-left: -27px;
+    }
+
+  @media print {
+    .container{
+        display: none;
+    }
+   } 
+    @media print {
+    .maincontainer{
+        width: 100%;
+        margin: 0px;
+    }
+    }
+}
+
+/* ==================================== */
+    @media print {
+    * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+    }
+    }
+    @page {
+    margin: 0;
+    }
+    @media print {
+    .side {
+        page-break-inside: avoid;
+    }
+    }
+    
+
+}
